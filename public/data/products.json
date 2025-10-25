@@ -1,0 +1,27 @@
+[
+    {
+      "id": 1,
+      "name": "La hora de los depredadoresice",
+      "price": 29.99,
+      "category": "libros",
+      "description": "En este ensayo lleva al lector a un viaje fascinante y aterrador por los nuevos centros geopolíticos, de Nueva York a Buenos Aires o Arabia Saudí, de las reuniones ultrasecretas a violentas luchas por el poder..",
+      "imageUrl": "/images/la_hora_de_los_depredadores.jpg"  
+    },
+    {
+      "id": 2,
+      "name": "El Ultimo Secreto",
+      "price": 49.99,
+      "category": "libros",
+      "description": "una novela de misterio fascinante.",
+      "imageUrl": "/images/el_ultimo_secreto"  
+    },
+    {
+      "id": 3,
+      "name": "Mi niñera de la KGB",
+      "price": 19.99,
+      "category": "libros",
+      "description": "ALa española frica de las Heras fue captada por los servicios secretos soviéticos en 1937",
+      "imageUrl": "/images/la_niñera.webp"  
+    }
+    
+]
